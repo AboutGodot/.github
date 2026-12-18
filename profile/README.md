@@ -6,7 +6,7 @@
 
 ## 项目示例
 
-[GodotSkate](https://github.com/AboutGodot/GodotSkate) · [GodotSnake](https://github.com/AboutGodot/GodotSnake) · [MissiveDefense](https://github.com/AboutGodot/MissiveDefense) · [UnderworldGodot](https://github.com/AboutGodot/UnderworldGodot)
+[godot-skateboarding-game](https://github.com/AboutGodot/godot-skateboarding-game) · [godot-snake-game](https://github.com/AboutGodot/godot-snake-game) · [MissiveDefense](https://github.com/AboutGodot/MissiveDefense) · [UnderworldGodot](https://github.com/AboutGodot/UnderworldGodot)
 
 ## 相关方向
 
